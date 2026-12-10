@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "source-han-serif-sc-bold",
+    "Title": "Source Han Serif SC Bold",
+    "File": "fonts/adobe/SourceHanSerifSC-Bold.otf"
+  },
+  {
+    "Id": "source-han-serif-sc-heavy",
+    "Title": "Source Han Serif SC Heavy",
+    "File": "fonts/adobe/SourceHanSerifSC-Heavy.otf"
+  },
+  {
+    "Id": "gen-ryu-min-tw-bold",
+    "Title": "GenRyuMin2 TW Bold",
+    "File": "fonts/genryu/GenRyuMin2TW-B.otf"
+  },
+  {
+    "Id": "gen-ryu-min-tw-heavy",
+    "Title": "GenRyuMin2 TW Heavy",
+    "File": "fonts/genryu/GenRyuMin2TW-H.otf"
+  },
+  {
+    "Id": "swei-jay-serif-sc-bold",
+    "Title": "Swei Jay Serif CJK SC Bold",
+    "File": "fonts/swei/SweiJaySerifCJKsc-Bold.ttf"
+  },
+  {
+    "Id": "swei-jay-serif-sc-black",
+    "Title": "Swei Jay Serif CJK SC Black",
+    "File": "fonts/swei/SweiJaySerifCJKsc-Black.ttf"
+  },
+  {
+    "Id": "noto-serif-sc-medium",
+    "Title": "Noto Serif SC Medium",
+    "File": "fonts/google/NotoSerifSC-Medium.static.ttf"
+  },
+  {
+    "Id": "source-han-serif-cn-medium",
+    "Title": "Source Han Serif CN Medium",
+    "File": "fonts/adobe/SourceHanSerifCN-Medium.otf"
+  },
+  {
+    "Id": "source-han-serif-sc-medium",
+    "Title": "Source Han Serif SC Medium",
+    "File": "fonts/adobe/SourceHanSerifSC-Medium.otf"
+  }
+]

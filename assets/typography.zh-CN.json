@@ -1,0 +1,5300 @@
+{
+  "default_size_scale": 1.0,
+  "preserve_inline_size_tags": true,
+  "fonts": [
+    {
+      "id": "source-han-serif-sc-bold",
+      "label": "思源宋体 SC · Bold",
+      "family": "Source Han Serif SC",
+      "weight": "Bold",
+      "source": "adobe",
+      "upstream_path": "OTF/SimplifiedChinese/SourceHanSerifSC-Bold.otf",
+      "file": "fonts/adobe/SourceHanSerifSC-Bold.otf"
+    },
+    {
+      "id": "source-han-serif-sc-heavy",
+      "label": "思源宋体 SC · Heavy",
+      "family": "Source Han Serif SC",
+      "weight": "Heavy",
+      "source": "adobe",
+      "upstream_path": "OTF/SimplifiedChinese/SourceHanSerifSC-Heavy.otf",
+      "file": "fonts/adobe/SourceHanSerifSC-Heavy.otf"
+    },
+    {
+      "id": "gen-ryu-min-tw-bold",
+      "label": "源流明体 TW · Bold",
+      "family": "GenRyuMin2 TW",
+      "weight": "Bold",
+      "source": "genryu",
+      "upstream_path": "otf/TW/GenRyuMin2TW-B.otf",
+      "file": "fonts/genryu/GenRyuMin2TW-B.otf"
+    },
+    {
+      "id": "gen-ryu-min-tw-heavy",
+      "label": "源流明体 TW · Heavy",
+      "family": "GenRyuMin2 TW",
+      "weight": "Heavy",
+      "source": "genryu",
+      "upstream_path": "otf/TW/GenRyuMin2TW-H.otf",
+      "file": "fonts/genryu/GenRyuMin2TW-H.otf"
+    },
+    {
+      "id": "swei-jay-serif-sc-bold",
+      "label": "狮尾简中宋体 SC · Bold",
+      "family": "Swei Jay Serif CJK SC",
+      "weight": "Bold",
+      "source": "swei",
+      "upstream_path": "CJK SC/SweiJaySerifCJKsc-Bold.ttf",
+      "file": "fonts/swei/SweiJaySerifCJKsc-Bold.ttf"
+    },
+    {
+      "id": "swei-jay-serif-sc-black",
+      "label": "狮尾简中宋体 SC · Black",
+      "family": "Swei Jay Serif CJK SC",
+      "weight": "Black",
+      "source": "swei",
+      "upstream_path": "CJK SC/SweiJaySerifCJKsc-Black.ttf",
+      "file": "fonts/swei/SweiJaySerifCJKsc-Black.ttf"
+    },
+    {
+      "id": "noto-serif-sc-medium",
+      "label": "Noto Serif SC · Medium（Google）",
+      "family": "Noto Serif SC",
+      "weight": "Medium",
+      "source": "google",
+      "upstream_path": "ofl/notoserifsc/NotoSerifSC[wght].ttf",
+      "file": "fonts/google/NotoSerifSC[wght].ttf",
+      "axes": {
+        "wght": 500
+      }
+    },
+    {
+      "id": "source-han-serif-cn-medium",
+      "label": "思源宋体 CN · Medium（Adobe）",
+      "family": "Source Han Serif CN",
+      "weight": "Medium",
+      "source": "adobe",
+      "upstream_path": "SubsetOTF/CN/SourceHanSerifCN-Medium.otf",
+      "file": "fonts/adobe/SourceHanSerifCN-Medium.otf"
+    },
+    {
+      "id": "source-han-serif-sc-medium",
+      "label": "思源宋体 SC · Medium（Adobe）",
+      "family": "Source Han Serif SC",
+      "weight": "Medium",
+      "source": "adobe",
+      "upstream_path": "OTF/SimplifiedChinese/SourceHanSerifSC-Medium.otf",
+      "file": "fonts/adobe/SourceHanSerifSC-Medium.otf"
+    }
+  ],
+  "objects": {
+    "UIDialoguePopup/Panel/MessageBox/TxtMessage": {
+      "asset": "Assets/Data/UI/Prefab/Dialogue/UIDialoguePopup.prefab",
+      "original": {
+        "path": "UIDialoguePopup/Panel/MessageBox/TxtMessage",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 26.0,
+        "base_size": 26.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 26.0,
+        "base_size": 26.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIDialoguePopup/Panel/MessageBox/NextIndicator/ImgArrow/TxtKey": {
+      "asset": "Assets/Data/UI/Prefab/Dialogue/UIDialoguePopup.prefab",
+      "original": {
+        "path": "UIDialoguePopup/Panel/MessageBox/NextIndicator/ImgArrow/TxtKey",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 34.0,
+        "base_size": 34.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 34.0,
+        "base_size": 34.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIDialoguePopup/Panel/MessageBox/NextIndicator/TxtKey": {
+      "asset": "Assets/Data/UI/Prefab/Dialogue/UIDialoguePopup.prefab",
+      "original": {
+        "path": "UIDialoguePopup/Panel/MessageBox/NextIndicator/TxtKey",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIDialoguePopup/Panel/NameBox/TxtName": {
+      "asset": "Assets/Data/UI/Prefab/Dialogue/UIDialoguePopup.prefab",
+      "original": {
+        "path": "UIDialoguePopup/Panel/NameBox/TxtName",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIDialoguePopup/SubtitlePanel/TxtSubtitle": {
+      "asset": "Assets/Data/UI/Prefab/Dialogue/UIDialoguePopup.prefab",
+      "original": {
+        "path": "UIDialoguePopup/SubtitlePanel/TxtSubtitle",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 26.0,
+        "base_size": 26.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 26.0,
+        "base_size": 26.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIDialoguePopup/SubtitlePanel/NextIndicator/ImgArrow/TxtKey": {
+      "asset": "Assets/Data/UI/Prefab/Dialogue/UIDialoguePopup.prefab",
+      "original": {
+        "path": "UIDialoguePopup/SubtitlePanel/NextIndicator/ImgArrow/TxtKey",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 34.0,
+        "base_size": 34.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 34.0,
+        "base_size": 34.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIDialoguePopup/SubtitlePanel/NextIndicator/TxtKey": {
+      "asset": "Assets/Data/UI/Prefab/Dialogue/UIDialoguePopup.prefab",
+      "original": {
+        "path": "UIDialoguePopup/SubtitlePanel/NextIndicator/TxtKey",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIDialoguePopup/ProfilePortrait/ProfileNameBox/TxtName": {
+      "asset": "Assets/Data/UI/Prefab/Dialogue/UIDialoguePopup.prefab",
+      "original": {
+        "path": "UIDialoguePopup/ProfilePortrait/ProfileNameBox/TxtName",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 25.0,
+        "base_size": 25.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 25.0,
+        "base_size": 25.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UISubtitlePopup/Panel/TxtSubtitle": {
+      "asset": "Assets/Data/UI/Prefab/Dialogue/UISubtitlePopup.prefab",
+      "original": {
+        "path": "UISubtitlePopup/Panel/TxtSubtitle",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 26.0,
+        "base_size": 26.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 26.0,
+        "base_size": 26.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipAcquirePopup/TxtTitle": {
+      "asset": "Assets/Data/UI/Prefab/EquipAcquire/UIEquipAcquirePopup.prefab",
+      "original": {
+        "path": "UIEquipAcquirePopup/TxtTitle",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 52.0,
+        "base_size": 52.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 52.0,
+        "base_size": 52.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIEquipAcquirePopup/TxtDescription": {
+      "asset": "Assets/Data/UI/Prefab/EquipAcquire/UIEquipAcquirePopup.prefab",
+      "original": {
+        "path": "UIEquipAcquirePopup/TxtDescription",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 27.0,
+        "base_size": 27.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 27.0,
+        "base_size": 27.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipAcquirePopup/TxtCloseHint": {
+      "asset": "Assets/Data/UI/Prefab/EquipAcquire/UIEquipAcquirePopup.prefab",
+      "original": {
+        "path": "UIEquipAcquirePopup/TxtCloseHint",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (1)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (1)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (1)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (1)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (1)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (1)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (2)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (2)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (2)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (2)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (2)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (2)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (3)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (3)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (3)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (3)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (3)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/EquipSlot/UICommonIcon (3)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/Preview/Name/text": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/Preview/Name/text",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 36.0,
+        "base_size": 36.0,
+        "auto": true,
+        "min": 0.0,
+        "max": 36.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 36.0,
+        "base_size": 36.0,
+        "auto": true,
+        "min": 0.0,
+        "max": 36.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/Preview/Desc": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/Preview/Desc",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 2.0,
+        "base_size": 2.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 2.0,
+        "base_size": 2.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/Preview/StatusInfos/StatusInfo1": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/Preview/StatusInfos/StatusInfo1",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/Preview/StatusInfos/StatusInfo2": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/Preview/StatusInfos/StatusInfo2",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/WeaponPartLabels/Handle": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/WeaponPartLabels/Handle",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 24.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.EquipShop.Part.Handle",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 24.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/WeaponPartLabels/Spear": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/WeaponPartLabels/Spear",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 24.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.EquipShop.Part.Spear",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 24.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Contents/WeaponPartLabels/Canopy": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Contents/WeaponPartLabels/Canopy",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 24.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.EquipShop.Part.Canopy",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 24.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Top/TabGuide/Previous": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Top/TabGuide/Previous",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Top/TabGuide/Current": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Top/TabGuide/Current",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/Top/TabGuide/Next": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/Top/TabGuide/Next",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (1)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (1)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (1)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (1)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (1)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (1)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (2)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (2)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (2)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (2)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (2)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (2)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (3)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (3)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (3)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (3)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (3)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (3)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (4)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (4)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (4)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (4)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (4)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (4)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (5)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (5)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (5)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (5)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (5)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (5)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (6)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (6)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (6)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (6)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (6)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (6)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (7)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (7)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (7)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (7)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (7)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (7)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (8)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (8)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (8)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (8)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (8)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (8)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (9)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (9)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (9)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (9)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (9)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (9)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (10)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (10)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (10)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (10)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (10)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (10)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (11)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (11)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (11)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (11)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (11)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (11)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (12)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (12)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (12)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (12)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (12)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (12)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (13)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (13)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (13)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (13)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (13)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (13)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (14)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (14)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (14)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (14)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (14)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (14)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (15)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (15)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (15)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (15)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (15)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (15)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (16)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (16)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (16)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (16)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (16)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (16)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (17)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (17)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (17)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (17)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (17)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/List/UICommonIcon (17)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/Info/textName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/Info/textName",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 36.0,
+        "base_size": 36.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 36.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 36.0,
+        "base_size": 36.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 36.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/Info/textDesc": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/Info/textDesc",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 2.0,
+        "base_size": 2.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 2.0,
+        "base_size": 2.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/Info/StatusInfos/StatusInfo1": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/Info/StatusInfos/StatusInfo1",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/Info/StatusInfos/StatusInfo2": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/Info/StatusInfos/StatusInfo2",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/Note/Title/textTitle": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/Note/Title/textTitle",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 0.0,
+        "max": 36.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.EquipShop.GalesNote",
+            "language": null,
+            "font": null
+          },
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 0.0,
+        "max": 36.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/EquipList/Note/text": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/EquipList/Note/text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 14.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 14.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (1)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (1)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (1)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (1)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (1)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (1)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (2)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (2)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (2)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (2)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (2)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (2)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (3)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (3)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (3)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (3)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (3)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (3)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (4)/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (4)/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (4)/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (4)/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (4)/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/List/Content/UICommonIcon (4)/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/Info/textName": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/Info/textName",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 36.0,
+        "base_size": 36.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 36.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 36.0,
+        "base_size": 36.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 36.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/Info/textDesc": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/Info/textDesc",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 2.0,
+        "base_size": 2.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 2.0,
+        "base_size": 2.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/Info/StatusInfos/StatusInfo1": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/Info/StatusInfos/StatusInfo1",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/Info/StatusInfos/StatusInfo2": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/Info/StatusInfos/StatusInfo2",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 1.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/Note/Title/textTitle": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/Note/Title/textTitle",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 0.0,
+        "max": 36.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.EquipShop.GalesNote",
+            "language": null,
+            "font": null
+          },
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 0.0,
+        "max": 36.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/CharmList/Note/text": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/CharmList/Note/text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 14.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 14.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/KeyGuide": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/KeyGuide",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIEquipShopPopup/Frame/SelectGuidePanel/SelectGuide": {
+      "asset": "Assets/Data/UI/Prefab/EquipShop/UIEquipShopPopup.prefab",
+      "original": {
+        "path": "UIEquipShopPopup/Frame/SelectGuidePanel/SelectGuide",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIItemAcquirePopup/TxtDescription": {
+      "asset": "Assets/Data/UI/Prefab/ItemAcquire/UIItemAcquirePopup.prefab",
+      "original": {
+        "path": "UIItemAcquirePopup/TxtDescription",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 27.0,
+        "base_size": 27.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 27.0,
+        "base_size": 27.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIItemAcquirePopup/TxtDescription/TxtTitle": {
+      "asset": "Assets/Data/UI/Prefab/ItemAcquire/UIItemAcquirePopup.prefab",
+      "original": {
+        "path": "UIItemAcquirePopup/TxtDescription/TxtTitle",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 52.0,
+        "base_size": 52.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 52.0,
+        "base_size": 52.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIItemAcquirePopup/TxtCloseHint": {
+      "asset": "Assets/Data/UI/Prefab/ItemAcquire/UIItemAcquirePopup.prefab",
+      "original": {
+        "path": "UIItemAcquirePopup/TxtCloseHint",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/ReplacementPanel/ReplacementHeader/CurrentSkillIcon/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/ReplacementPanel/ReplacementHeader/CurrentSkillIcon/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/ReplacementPanel/ReplacementHeader/CurrentSkillIcon/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/ReplacementPanel/ReplacementHeader/CurrentSkillIcon/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/ReplacementPanel/ReplacementHeader/CurrentSkillIcon/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/ReplacementPanel/ReplacementHeader/CurrentSkillIcon/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/Text/textCardTitle": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/Text/textCardTitle",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": true,
+        "min": 28.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": true,
+        "min": 28.0,
+        "max": 48.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/Text/textCardDesc": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/Text/textCardDesc",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 26.0,
+        "base_size": 26.0,
+        "auto": true,
+        "min": 18.0,
+        "max": 22.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 26.0,
+        "base_size": 26.0,
+        "auto": true,
+        "min": 18.0,
+        "max": 22.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/Text/textCardStat": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/Text/textCardStat",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 18.0,
+        "max": 20.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 18.0,
+        "max": 20.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/Text/textCardTier3Guide": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/Text/textCardTier3Guide",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 16.0,
+        "max": 22.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 20.0,
+        "auto": true,
+        "min": 16.0,
+        "max": 22.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/Text/imgCardGradeBG/textCardGrade": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/Text/imgCardGradeBG/textCardGrade",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/Text/PriceGroup/ValidRooms": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/Text/PriceGroup/ValidRooms",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/Text/PriceGroup/TextPrice": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/Text/PriceGroup/TextPrice",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/Text/textCardLevel": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/Text/textCardLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/ImageUsage/TextUsage": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/ImageUsage/TextUsage",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 25.0,
+        "base_size": 25.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UIRoomRewardPopup.Card.Help",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 25.0,
+        "base_size": 25.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/ImageUsage/TextHowTo": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/ImageUsage/TextHowTo",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/UICommonIcon/3.DiceEffect/Level/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/UICommonIcon/3.DiceEffect/Level/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/UICommonIcon/3.DiceEffect/TextName": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/UICommonIcon/3.DiceEffect/TextName",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 16.0,
+        "base_size": 16.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 126.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIRoomRewardCard/Form/UICommonIcon/4.Buff/RemainTime/TextLevel": {
+      "asset": "Assets/Data/UI/Prefab/RoomReward/UIRoomRewardCard.prefab",
+      "original": {
+        "path": "UIRoomRewardCard/Form/UICommonIcon/4.Buff/RemainTime/TextLevel",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 48.0,
+        "base_size": 48.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 48.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIKeySettingSlot/Label": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UIKeySettingSlot.prefab",
+      "original": {
+        "path": "UIKeySettingSlot/Label",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIKeySettingSlot/Value": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UIKeySettingSlot.prefab",
+      "original": {
+        "path": "UIKeySettingSlot/Value",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIKeySettingSlot/KeyboardCell/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UIKeySettingSlot.prefab",
+      "original": {
+        "path": "UIKeySettingSlot/KeyboardCell/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIKeySettingSlot/GamepadCell/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UIKeySettingSlot.prefab",
+      "original": {
+        "path": "UIKeySettingSlot/GamepadCell/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UILanguageSlot/Label": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UILanguageSlot.prefab",
+      "original": {
+        "path": "UILanguageSlot/Label",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsMenuPopup/Form/Title/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsMenuPopup.prefab",
+      "original": {
+        "path": "UISettingsMenuPopup/Form/Title/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsMenuPopup.Title",
+            "language": null,
+            "font": null
+          },
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UISettingsMenuPopup/Form/TextDesc": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsMenuPopup.prefab",
+      "original": {
+        "path": "UISettingsMenuPopup/Form/TextDesc",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsMenuPopup/Form/SystemMenu/BtnSetting/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsMenuPopup.prefab",
+      "original": {
+        "path": "UISettingsMenuPopup/Form/SystemMenu/BtnSetting/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsMenuPopup.Button.Setting",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsMenuPopup/Form/SystemMenu/BtnDisplay/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsMenuPopup.prefab",
+      "original": {
+        "path": "UISettingsMenuPopup/Form/SystemMenu/BtnDisplay/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsMenuPopup.Button.Display",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsMenuPopup/Form/SystemMenu/BtnKeys/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsMenuPopup.prefab",
+      "original": {
+        "path": "UISettingsMenuPopup/Form/SystemMenu/BtnKeys/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsMenuPopup.Button.Keys",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsMenuPopup/Form/SystemMenu/BtnLanguage/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsMenuPopup.prefab",
+      "original": {
+        "path": "UISettingsMenuPopup/Form/SystemMenu/BtnLanguage/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsMenuPopup.Button.Language",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsMenuPopup/Form/TxtKeyGuide": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsMenuPopup.prefab",
+      "original": {
+        "path": "UISettingsMenuPopup/Form/TxtKeyGuide",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Title": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Title",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 3.0,
+        "max": 36.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsPopup.Title",
+            "language": null,
+            "font": null
+          },
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 3.0,
+        "max": 36.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Bgm_Label": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Bgm_Label",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsPopup.Bgm",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Bgm_Value": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Bgm_Value",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Fx_Label": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Fx_Label",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsPopup.Fx",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Fx_Value": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Fx_Value",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Voice_Label": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Voice_Label",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsPopup.Voice",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Voice_Value": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Voice_Value",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 28.0,
+        "base_size": 28.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Vibration_Label": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Vibration_Label",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsPopup.PadVibration",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/InputHelp_Label": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/InputHelp_Label",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsPopup.InputHelp",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Telemetry_Label": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Telemetry_Label",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsPopup.Telemetry",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Telemetry_Id": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Telemetry_Id",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 20.0,
+        "base_size": 20.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/Reset_Label": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/Reset_Label",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISettingsPopup.Reset",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 10.0,
+        "max": 40.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISettingsPopup/Content/TxtKeyGuide": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISettingsPopup.prefab",
+      "original": {
+        "path": "UISettingsPopup/Content/TxtKeyGuide",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISystemMenuPopup/Form/Title/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISystemMenuPopup.prefab",
+      "original": {
+        "path": "UISystemMenuPopup/Form/Title/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UIGameMenuPopup.Title",
+            "language": null,
+            "font": null
+          },
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UISystemMenuPopup/Form/TextDesc": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISystemMenuPopup.prefab",
+      "original": {
+        "path": "UISystemMenuPopup/Form/TextDesc",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISystemMenuPopup/Form/SystemMenu/BtnContinue/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISystemMenuPopup.prefab",
+      "original": {
+        "path": "UISystemMenuPopup/Form/SystemMenu/BtnContinue/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UIGameMenuPopup.System.Button.Continue",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISystemMenuPopup/Form/SystemMenu/BtnHub/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISystemMenuPopup.prefab",
+      "original": {
+        "path": "UISystemMenuPopup/Form/SystemMenu/BtnHub/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UIGameMenuPopup.System.Button.Hub",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISystemMenuPopup/Form/SystemMenu/BtnTitle/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISystemMenuPopup.prefab",
+      "original": {
+        "path": "UISystemMenuPopup/Form/SystemMenu/BtnTitle/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UIGameMenuPopup.System.Button.Title",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISystemMenuPopup/Form/SystemMenu/BtnSetting/Text": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISystemMenuPopup.prefab",
+      "original": {
+        "path": "UISystemMenuPopup/Form/SystemMenu/BtnSetting/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UIGameMenuPopup.System.Button.Setting",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 18.0,
+        "base_size": 18.0,
+        "auto": false,
+        "min": 1.0,
+        "max": 50.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UISystemMenuPopup/Form/TxtKeyGuide": {
+      "asset": "Assets/Data/UI/Prefab/SystemMenu/UISystemMenuPopup.prefab",
+      "original": {
+        "path": "UISystemMenuPopup/Form/TxtKeyGuide",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UITitlePopup/Form/BtnStart/Text": {
+      "asset": "Assets/Data/UI/Prefab/UITitlePopup.prefab",
+      "original": {
+        "path": "UITitlePopup/Form/BtnStart/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko SDF - OL 330000FF 0.24",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 125.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 2.0,
+        "max": 125.0,
+        "material": "Font_ko SDF - OL 330000FF 0.24"
+      }
+    },
+    "UITitlePopup/Form/MenuList/ButtonStart/Text": {
+      "asset": "Assets/Data/UI/Prefab/UITitlePopup.prefab",
+      "original": {
+        "path": "UITitlePopup/Form/MenuList/ButtonStart/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISystemMenuPopup.Button.Start",
+            "language": null,
+            "font": null
+          },
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UITitlePopup/Form/MenuList/ButtonSetting/Text": {
+      "asset": "Assets/Data/UI/Prefab/UITitlePopup.prefab",
+      "original": {
+        "path": "UITitlePopup/Form/MenuList/ButtonSetting/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISystemMenuPopup.Button.Setting",
+            "language": null,
+            "font": null
+          },
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UITitlePopup/Form/MenuList/ButtonDeleteSave/Text": {
+      "asset": "Assets/Data/UI/Prefab/UITitlePopup.prefab",
+      "original": {
+        "path": "UITitlePopup/Form/MenuList/ButtonDeleteSave/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISystemMenuPopup.Button.DeleteSave",
+            "language": null,
+            "font": null
+          },
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UITitlePopup/Form/MenuList/ButtonExit/Text": {
+      "asset": "Assets/Data/UI/Prefab/UITitlePopup.prefab",
+      "original": {
+        "path": "UITitlePopup/Form/MenuList/ButtonExit/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISystemMenuPopup.Button.Exit",
+            "language": null,
+            "font": null
+          },
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UITitlePopup/Form/MenuList/SpaceKey/Text": {
+      "asset": "Assets/Data/UI/Prefab/UITitlePopup.prefab",
+      "original": {
+        "path": "UITitlePopup/Form/MenuList/SpaceKey/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UIResourceLocalizerTMP",
+            "key": "UI.UISystemMenuPopup.Button.Help",
+            "language": null,
+            "font": null
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 22.0,
+        "base_size": 22.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UITutorialPopup/Form/BGText/Text": {
+      "asset": "Assets/Data/UI/Prefab/UITutorialPopup.prefab",
+      "original": {
+        "path": "UITutorialPopup/Form/BGText/Text",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko SDF - OL 330000FF 0.18",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 0.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 2,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 0.0,
+        "max": 50.0,
+        "material": "Font_ko SDF - OL 330000FF 0.18"
+      }
+    },
+    "UITutorialPopup/Form/BGText/TextButton": {
+      "asset": "Assets/Data/UI/Prefab/UITutorialPopup.prefab",
+      "original": {
+        "path": "UITutorialPopup/Form/BGText/TextButton",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko SDF - OL 330000FF 0.18",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 0.0,
+        "max": 50.0,
+        "font_weight": 400,
+        "font_style": 2,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 0.0,
+        "max": 50.0,
+        "material": "Font_ko SDF - OL 330000FF 0.18"
+      }
+    },
+    "UITutorialPopup/Form/BGImage/TextTitle": {
+      "asset": "Assets/Data/UI/Prefab/UITutorialPopup.prefab",
+      "original": {
+        "path": "UITutorialPopup/Form/BGImage/TextTitle",
+        "text_component": "TextMeshProUGUI",
+        "font": "HeirofLightBold SDF",
+        "material": "HeirofLightBold Atlas Material",
+        "size": 46.0,
+        "base_size": 46.0,
+        "auto": true,
+        "min": 36.0,
+        "max": 46.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": [
+          {
+            "component": "UILocalizedFont",
+            "key": null,
+            "language": "ja",
+            "font": "KaiseiTokumin ExtraBold SDF"
+          }
+        ]
+      },
+      "zh-CN": {
+        "font_asset": "HeirofLightBold SDF",
+        "chinese_fallback_preset": "source-han-serif-sc-bold",
+        "size": 46.0,
+        "base_size": 46.0,
+        "auto": true,
+        "min": 36.0,
+        "max": 46.0,
+        "material": "HeirofLightBold Atlas Material"
+      }
+    },
+    "UITutorialPopup/Form/BGImage/TextMessage": {
+      "asset": "Assets/Data/UI/Prefab/UITutorialPopup.prefab",
+      "original": {
+        "path": "UITutorialPopup/Form/BGImage/TextMessage",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 24.0,
+        "base_size": 24.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UITutorialPopup/Form/BGImage/TextClose": {
+      "asset": "Assets/Data/UI/Prefab/UITutorialPopup.prefab",
+      "original": {
+        "path": "UITutorialPopup/Form/BGImage/TextClose",
+        "text_component": "TextMeshProUGUI",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 30.0,
+        "base_size": 30.0,
+        "auto": false,
+        "min": 18.0,
+        "max": 72.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    },
+    "UIWorldDialogueLine": {
+      "asset": "Assets/Data/Prefab/WorldDialogue/UIWorldDialogueLine.prefab",
+      "original": {
+        "path": "UIWorldDialogueLine",
+        "text_component": "TextMeshPro",
+        "font": "Font_ko SDF",
+        "material": "Font_ko_o Atlas Material",
+        "size": 1.5,
+        "base_size": 1.5,
+        "auto": false,
+        "min": 1.0,
+        "max": 6.0,
+        "font_weight": 400,
+        "font_style": 0,
+        "localization_components": []
+      },
+      "zh-CN": {
+        "font_asset": "Font_ko SDF",
+        "chinese_fallback_preset": "noto-serif-sc-medium",
+        "size": 1.5,
+        "base_size": 1.5,
+        "auto": false,
+        "min": 1.0,
+        "max": 6.0,
+        "material": "Font_ko_o Atlas Material"
+      }
+    }
+  }
+}
