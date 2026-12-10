@@ -11,6 +11,12 @@
 
 从 [Release v0.4.0-r3](https://github.com/Wayoo-game/ashen-oz-playtest-zh-cn/releases/tag/v0.4.0-r3) 下载附件 **AshenOZ-Playtest-ZH-CN-v0.4.0-r3.zip**。退出游戏，完整解压后双击 **安装汉化.bat**，再从 Steam 启动游戏。自动查找失败时，打开 **汉化设置与安装器.bat**，手动选择包含 AshenOZ.exe 的目录。 [完整玩家说明](docs/Player-README.md)
 
+**百度网盘备用下载**（提取码 `c57b`）。 [百度网盘](https://pan.baidu.com/s/1HIYCI0u-705Gz2zC54r1Qw?pwd=c57b)
+
+## 翻译对照表
+
+仓库根目录的 `翻译对照表.html` 收录全部 **1,601 条**文本，可逐条查看英文原文、日文参考与简体中文译文，也可按关键词查找。在 GitHub 打开文件后，点击 **Download raw file** 下载，再用浏览器打开即可离线查看。 [翻译对照表.html](./翻译对照表.html)
+
 ## 字体
 
 - **标题**默认使用狮尾鸴宋体 SC Bold，字重较粗，适合标题和栏目名。
@@ -51,6 +57,12 @@ The Ashen OZ Playtest Simplified Chinese Patch targets the **December 10, 2026 W
 ### Installation
 
 Download **AshenOZ-Playtest-ZH-CN-v0.4.0-r3.zip** from the release page. Close the game, extract the entire ZIP, then double-click **安装汉化.bat** (Install Patch). Launch the game from Steam. If the installer cannot find the game automatically, run **汉化设置与安装器.bat** (Patch Settings and Installer) and select the folder containing **AshenOZ.exe**. [Release v0.4.0-r3](https://github.com/Wayoo-game/ashen-oz-playtest-zh-cn/releases/tag/v0.4.0-r3) · [Full player guide in Chinese](docs/Player-README.md)
+
+**Baidu Netdisk mirror** (extraction code `c57b`). [Baidu Netdisk](https://pan.baidu.com/s/1HIYCI0u-705Gz2zC54r1Qw?pwd=c57b)
+
+### Translation comparison
+
+The `翻译对照表.html` file in the repository root contains **all 1,601 entries**, with searchable columns for the original English text, Japanese reference text, and Simplified Chinese translations. Open the file on GitHub, select **Download raw file**, then open the downloaded HTML in your browser for offline use. [Translation comparison table](./翻译对照表.html)
 
 ### Fonts
 
