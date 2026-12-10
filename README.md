@@ -7,6 +7,11 @@
 
 适配 **2026 年 12 月 10 日 Windows Steam Playtest**，含 1,601 条简中译文。补丁加载后可在 **Settings → Language** 选择简体中文。
 
+## 游戏官方链接
+
+- [Discord](https://discord.com/channels/1442881877558956148)
+- [Twitter（X）](https://x.com/OzAshborne)
+
 ## 玩家安装
 
 从 [Release v0.4.0-r3](https://github.com/Wayoo-game/ashen-oz-playtest-zh-cn/releases/tag/v0.4.0-r3) 下载附件 **AshenOZ-Playtest-ZH-CN-v0.4.0-r3.zip**。退出游戏，完整解压后双击 **安装汉化.bat**，再从 Steam 启动游戏。自动查找失败时，打开 **汉化设置与安装器.bat**，手动选择包含 AshenOZ.exe 的目录。 [完整玩家说明](docs/Player-README.md)
@@ -53,6 +58,11 @@ BepInEx 和字体沿用各自的上游许可。 [BepInEx 对应源码](https://g
 The Ashen OZ Playtest Simplified Chinese Patch targets the **December 10, 2026 Windows Steam Playtest build** and includes 1,601 Simplified Chinese translations. Once the patch is loaded, select **简体中文** under **Settings → Language**.
 
 > This mod was translated and built with the help of Antigravity. Please let us know if you find a translation error or bug, or have suggestions for improvement. [Submit feedback](https://github.com/Wayoo-game/ashen-oz-playtest-zh-cn/issues)
+
+### Official game links
+
+- [Discord](https://discord.com/channels/1442881877558956148)
+- [Twitter (X)](https://x.com/OzAshborne)
 
 ### Installation
 
