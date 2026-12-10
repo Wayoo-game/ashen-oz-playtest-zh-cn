@@ -1,5 +1,10 @@
 # The Ashen OZ Playtest 简体中文汉化
 
+> 本mod的翻译和制作依靠Antigravity完成，如有纰漏或者bug，以及修改意见，敬请指出！
+> [提交反馈](https://github.com/Wayoo-game/ashen-oz-playtest-zh-cn/issues)
+
+[English version](#english)
+
 适配 **2026 年 12 月 10 日 Windows Steam Playtest**，含 1,601 条简中译文。补丁加载后可在 **Settings → Language** 选择简体中文。
 
 ## 玩家安装
@@ -34,3 +39,44 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Build-FromSource.ps1 -
 - `Build-FromSource.ps1` 从源码编译并组合安装包。
 
 BepInEx 和字体沿用各自的上游许可。 [BepInEx 对应源码](https://github.com/BepInEx/BepInEx/tree/dbc82f05b8ea34833de5b6a723eb60dd8398e0b1)
+
+---
+
+## English
+
+The Ashen OZ Playtest Simplified Chinese Patch targets the **December 10, 2026 Windows Steam Playtest build** and includes 1,601 Simplified Chinese translations. Once the patch is loaded, select **简体中文** under **Settings → Language**.
+
+> This mod was translated and built with the help of Antigravity. Please let us know if you find a translation error or bug, or have suggestions for improvement. [Submit feedback](https://github.com/Wayoo-game/ashen-oz-playtest-zh-cn/issues)
+
+### Installation
+
+Download **AshenOZ-Playtest-ZH-CN-v0.4.0-r3.zip** from the release page. Close the game, extract the entire ZIP, then double-click **安装汉化.bat** (Install Patch). Launch the game from Steam. If the installer cannot find the game automatically, run **汉化设置与安装器.bat** (Patch Settings and Installer) and select the folder containing **AshenOZ.exe**. [Release v0.4.0-r3](https://github.com/Wayoo-game/ashen-oz-playtest-zh-cn/releases/tag/v0.4.0-r3) · [Full player guide in Chinese](docs/Player-README.md)
+
+### Fonts
+
+- **Headings** use Swei Jay Serif CJK SC Bold by default, a heavier weight for titles and section headings.
+- **Body text** uses Noto Serif SC Medium by default for dialogue, item descriptions, and menu text.
+- The patch includes **nine serif presets**, including Source Han Serif SC/CN and GenRyuMin2 TW. In the default mode, press **F8** in-game to adjust heading and body fonts, or use **汉化设置与安装器.bat**. Font license files are included with the patch under the SIL Open Font License 1.1. [Full preset list](assets/runtime-fonts.json)
+
+### Build and install from source
+
+1. Clone the repository or choose **Code → Download ZIP** on GitHub and extract it. Install a .NET SDK that can target `net6.0`.
+2. If your game folder has no `BepInEx/interop` directory, install **BepInEx 6.0.0-be.793 (Windows x64 IL2CPP)** into it. Start the game once through Steam, then quit. If you have already installed the r2 patch from this repository and launched the game, you can usually go straight to the next step. [BepInEx builds](https://builds.bepinex.dev/projects/bepinex_be)
+3. Open PowerShell in the repository root. Run the command below with the path to your Steam game folder.
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Build-FromSource.ps1 -GameDirectory "D:\SteamLibrary\steamapps\common\The Ashen OZ Playtest" -Install
+```
+
+The script rebuilds `AshenOZ.Chinese.dll` from this source, uses the repository's Simplified Chinese language and typography files, and installs the result. The r2 download provides the verified loader, fonts, and installer assets. If you already have the r2 ZIP, add `-ReleaseZip "D:\Downloads\AshenOZ-r2.zip"`.
+
+Omit `-Install` to build without installing. Add `-Pack` to generate a distributable ZIP. The script prints the output path, which defaults to a subfolder of `.build`.
+
+### Repository contents
+
+- `src/AshenOZ.Chinese` contains the C# localization plugin and project file.
+- `assets` contains the Simplified Chinese language file, font configuration, typography rules, and game build checksums.
+- `tools/ModSettingsUI.ps1` provides installation, uninstallation, and font settings.
+- `Build-FromSource.ps1` compiles the plugin and assembles the installer package.
+
+BepInEx and the fonts retain their respective upstream licenses. [Corresponding BepInEx source](https://github.com/BepInEx/BepInEx/tree/dbc82f05b8ea34833de5b6a723eb60dd8398e0b1)
