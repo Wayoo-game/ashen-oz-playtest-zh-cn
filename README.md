@@ -6,6 +6,12 @@
 
 从 [Release v0.4.0-r3](https://github.com/Wayoo-game/ashen-oz-playtest-zh-cn/releases/tag/v0.4.0-r3) 下载附件 **AshenOZ-Playtest-ZH-CN-v0.4.0-r3.zip**。退出游戏，完整解压后双击 **安装汉化.bat**，再从 Steam 启动游戏。自动查找失败时，打开 **汉化设置与安装器.bat**，手动选择包含 AshenOZ.exe 的目录。 [完整玩家说明](docs/Player-README.md)
 
+## 字体
+
+- **标题**默认使用狮尾鸴宋体 SC Bold，字重较粗，适合标题和栏目名。
+- **正文**默认使用 Noto Serif SC Medium，用于对话、道具说明和菜单正文。
+- 补丁共有 **9 套宋体预设**，还可选思源宋体 SC/CN 和源流明体 TW。默认模式下可在游戏内按 **F8** 实时调整标题和正文字体，也可以在 **汉化设置与安装器.bat** 里设置。字体采用 SIL Open Font License 1.1，许可文件随安装包附带。 [完整预设列表](assets/runtime-fonts.json)
+
 ## 从源码构建和安装
 
 1. 克隆仓库，或者在 GitHub 点击 **Code → Download ZIP** 后解压。安装可构建 `net6.0` 的 .NET SDK。
