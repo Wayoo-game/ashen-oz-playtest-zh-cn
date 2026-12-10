@@ -5,7 +5,7 @@
 
 [English version](#english)
 
-适配 **2026 年 12 月 10 日 Windows Steam Playtest**，含 1,601 条简中译文。补丁加载后可在 **Settings → Language** 选择简体中文。
+适配 **2026 年 12 月 10 日 Windows Steam Playtest**，含 1,601 条简中译文和 **9 套可选的开源字体预设**。补丁加载后可在 **Settings → Language** 选择简体中文。
 
 ## 游戏官方链接
 
@@ -24,9 +24,16 @@
 
 ## 字体
 
-- **标题**默认使用狮尾鸴宋体 SC Bold，字重较粗，适合标题和栏目名。
+- **标题**默认使用狮尾简中宋体 SC Bold，字重较粗，适合标题和栏目名。
 - **正文**默认使用 Noto Serif SC Medium，用于对话、道具说明和菜单正文。
 - 补丁共有 **9 套宋体预设**，还可选思源宋体 SC/CN 和源流明体 TW。默认模式下可在游戏内按 **F8** 实时调整标题和正文字体，也可以在 **汉化设置与安装器.bat** 里设置。字体采用 SIL Open Font License 1.1，许可文件随安装包附带。 [完整预设列表](assets/runtime-fonts.json)
+
+**开源字体项目**
+
+- [狮尾简中宋体](https://github.com/max32002/swei-jay-serif)
+- [Noto Serif SC](https://fonts.google.com/noto/specimen/Noto+Serif+SC)
+- [思源宋体 SC / CN](https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R)
+- [源流明体 TW](https://github.com/ButTaiwan/genryu-font/releases/tag/v2.100)
 
 ## 从源码构建和安装
 
@@ -55,7 +62,7 @@ BepInEx 和字体沿用各自的上游许可。 [BepInEx 对应源码](https://g
 
 ## English
 
-The Ashen OZ Playtest Simplified Chinese Patch targets the **December 10, 2026 Windows Steam Playtest build** and includes 1,601 Simplified Chinese translations. Once the patch is loaded, select **简体中文** under **Settings → Language**.
+The Ashen OZ Playtest Simplified Chinese Patch targets the **December 10, 2026 Windows Steam Playtest build** and includes 1,601 Simplified Chinese translations and **nine selectable presets using open-source fonts**. Once the patch is loaded, select **简体中文** under **Settings → Language**.
 
 > This mod was translated and built with the help of Antigravity. Please let us know if you find a translation error or bug, or have suggestions for improvement. [Submit feedback](https://github.com/Wayoo-game/ashen-oz-playtest-zh-cn/issues)
 
@@ -79,6 +86,13 @@ The `翻译对照表.html` file in the repository root contains **all 1,601 entr
 - **Headings** use Swei Jay Serif CJK SC Bold by default, a heavier weight for titles and section headings.
 - **Body text** uses Noto Serif SC Medium by default for dialogue, item descriptions, and menu text.
 - The patch includes **nine serif presets**, including Source Han Serif SC/CN and GenRyuMin2 TW. In the default mode, press **F8** in-game to adjust heading and body fonts, or use **汉化设置与安装器.bat**. Font license files are included with the patch under the SIL Open Font License 1.1. [Full preset list](assets/runtime-fonts.json)
+
+**Open-source font projects**
+
+- [Swei Jay Serif](https://github.com/max32002/swei-jay-serif)
+- [Noto Serif SC](https://fonts.google.com/noto/specimen/Noto+Serif+SC)
+- [Source Han Serif SC / CN](https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R)
+- [GenRyuMin2 TW](https://github.com/ButTaiwan/genryu-font/releases/tag/v2.100)
 
 ### Build and install from source
 
